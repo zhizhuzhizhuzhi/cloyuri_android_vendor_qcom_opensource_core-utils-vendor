@@ -1,0 +1,8 @@
+{
+  "path": "vendor/qcom/opensource/core-utils-vendor",
+  "repository": "cloyuri_android_vendor_qcom_opensource_core-utils-vendor",
+  "source_revision": "b0ea2d5388e58a9934877eb60810babcb2fa5d8f",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
